@@ -21,7 +21,7 @@ Cops keep shooting, you keep walking away.
 
 
 ## Requirements
-- [SuperBLT](https://superblt.znix.xyz/) pliss install it from mod workshop in x64 version or use this link  [SuperBLT](https://modworkshop.net/mod/58342)
+- [SuperBLT](https://superblt.znix.xyz/)  <--  ||| 32bit pliss install it from mod workshop in x64 version or use this ||| 64bit link -->  [SuperBLT](https://modworkshop.net/mod/58342)
 - VanillaHUD Plus (optional, only for the "%Dodge" panel)
 
 ## Installation
