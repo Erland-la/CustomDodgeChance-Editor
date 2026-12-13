@@ -1,0 +1,16 @@
+{
+	"custom_dodge_menu_title": "Custom Dodge Chance",
+	"custom_dodge_menu_desc": "Set your dodge chance from 0% to 101%.",
+	"custom_dodge_enabled_title": "Enable Custom Dodge",
+	"custom_dodge_enabled_desc": "When off, the game's normal dodge chance is used.",
+	"custom_dodge_chance_title": "Dodge Chance (%)",
+	"custom_dodge_chance_desc": "Your total dodge chance. 0 = never dodge, 101 = always dodge.",
+	"custom_dodge_dump_title": "Dump Dodge Info (debug)",
+	"custom_dodge_dump_desc": "Writes all dodge values to saves/custom_dodge_dump.txt. Use it inside a heist.",
+	"custom_dodge_show_hud_title": "Show Dodge On Screen",
+	"custom_dodge_show_hud_desc": "Shows a small 'Dodge: X%' text on the HUD during a heist.",
+	"custom_dodge_hud_x_title": "Indicator X Position (%)",
+	"custom_dodge_hud_x_desc": "Horizontal position of the dodge text (0 = left, 100 = right).",
+	"custom_dodge_hud_y_title": "Indicator Y Position (%)",
+	"custom_dodge_hud_y_desc": "Vertical position of the dodge text (0 = top, 100 = bottom)."
+}

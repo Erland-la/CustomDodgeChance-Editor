@@ -1,0 +1,35 @@
+{
+	"name": "Custom Dodge Chance",
+	"description": "Set your total dodge chance anywhere from 0% to 101% from the Mod Options menu. Replaces all other dodge sources.",
+	"author": "Erland",
+	"contact": "",
+	"version": "0.3",
+	"priority": 100,
+	"blt_version": 2,
+	"hooks": [
+		{
+			"hook_id": "lib/managers/menumanager",
+			"script_path": "lua/menu.lua"
+		},
+		{
+			"hook_id": "lib/managers/playermanager",
+			"script_path": "lua/playermanager.lua"
+		},
+		{
+			"hook_id": "lib/tweak_data/playertweakdata",
+			"script_path": "lua/playertweakdata.lua"
+		},
+		{
+			"hook_id": "lib/units/beings/player/playerdamage",
+			"script_path": "lua/playerdamage.lua"
+		},
+		{
+			"hook_id": "lib/tweak_data/upgradestweakdata",
+			"script_path": "lua/upgradestweakdata.lua"
+		},
+		{
+			"hook_id": "lib/managers/hudmanager",
+			"script_path": "lua/hudmanager.lua"
+		}
+	]
+}
