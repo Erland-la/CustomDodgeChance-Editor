@@ -15,8 +15,11 @@ Cops keep shooting, you keep walking away.
 - Optional on-screen "Dodge: X%" counter with adjustable position
 - VanillaHUD Plus "%Dodge" panel shows the slider value
 
+<img width="100" height="137" alt="image" src="https://github.com/user-attachments/assets/aac89849-aa14-4b73-9fad-3b097d013107" />
+
+
 ## Requirements
-- [SuperBLT](https://superblt.znix.xyz/)
+- [SuperBLT](https://superblt.znix.xyz/) pliss install it from mod workshop in x64 version or use this link  [SuperBLT](https://modworkshop.net/mod/58342)
 - VanillaHUD Plus (optional, only for the "%Dodge" panel)
 
 ## Installation
