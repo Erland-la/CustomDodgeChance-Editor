@@ -1,9 +1,9 @@
 {
 	"name": "Custom Dodge Chance",
 	"description": "Set your total dodge chance anywhere from 0% to 101% from the Mod Options menu. Replaces all other dodge sources.",
-	"author": "Erland",
+	"author": "erland",
 	"contact": "",
-	"version": "0.3",
+	"version": "1.7",
 	"priority": 100,
 	"blt_version": 2,
 	"hooks": [

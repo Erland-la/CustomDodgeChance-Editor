@@ -28,7 +28,7 @@ function PlayerManager:upgrade_value(category, upgrade, default)
 			return CustomDodge:GetValue()
 		elseif ZERO_KEYS[upgrade] then
 			return 0
-		elseif type(upgrade) == "string" and upgrade:sub(-12) == "_dodge_addend" then
+		elseif type(upgrade) == "string" and upgrade:sub(-13) == "_dodge_addend" then
 			return 0 -- Crook perk armor addend
 		elseif upgrade == "detection_risk_add_dodge_chance" then
 			return default
@@ -44,19 +44,4 @@ function PlayerManager:body_armor_value(category, ...)
 		return 0
 	end
 	return orig_body_armor_value(self, category, ...)
-end
-
--- Some HUDs read dodge straight from the upgrade tables using the skill level.
--- Make that level point at the edited value (and 0 for the other dodge tables).
-local orig_upgrade_level = PlayerManager.upgrade_level
-
-function PlayerManager:upgrade_level(category, upgrade, ...)
-	if category == "player" and CustomDodge.settings.enabled then
-		if upgrade == "passive_dodge_chance" then
-			return 1
-		elseif ZERO_KEYS[upgrade] then
-			return 0
-		end
-	end
-	return orig_upgrade_level(self, category, upgrade, ...)
 end
